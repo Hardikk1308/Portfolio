@@ -14,11 +14,11 @@
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
         rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
-    <script src="https://unpkg.com/framer-motion-utils@latest/dist/framer-motion-utils.js"></script>
 </head>
 
 <body>
-    <div class="cursor-glow"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
 
     <nav class="navbar glass">
         <div class="container nav-content">
@@ -27,18 +27,19 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
                 <li><a href="#contact" class="btn btn-primary glass-btn">Contact</a></li>
             </ul>
-            <div class="menu-toggle">
+            <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <i data-lucide="menu"></i>
-            </div>
+            </button>
         </div>
     </nav>
 
     <header class="hero">
         <div class="container hero-content">
             <div class="hero-text-wrapper" data-reveal="left">
-                <span class="badge">Flutter Developer & AI Enthusiast</span>
+                <span class="badge"><span class="status-dot" aria-hidden="true"></span>Flutter Developer & AI Enthusiast</span>
                 <h1>Building <span class="gradient-text">Real-World Apps</span> with Backend & AI</h1>
                 <p class="subtext">
                     Focused on solving practical problems through scalable mobile applications and
@@ -52,13 +53,25 @@
             </div>
             <div class="hero-visual" data-reveal="right">
                 <div class="visual-blob"></div>
+                <div class="orbit-ring orbit-ring-1" aria-hidden="true"></div>
+                <div class="orbit-ring orbit-ring-2" aria-hidden="true"></div>
                 <!-- Logic for visual component (maybe an abstract Flutter/AI animation) -->
                 <div class="floating-tech-grid">
-                    <div class="tech-icon floating" style="--delay: 0s; top: 10%; left: 40%;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter"></div>
-                    <div class="tech-icon floating" style="--delay: 1.5s; top: 50%; left: 10%;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase"></div>
-                    <div class="tech-icon floating" style="--delay: 0.8s; top: 40%; left: 70%;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"></div>
-                    <div class="tech-icon floating" style="--delay: 2s; top: 75%; left: 35%;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"></div>
-                    <div class="tech-icon floating" style="--delay: 1.2s; top: 20%; left: 15%;"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"></div>
+                    <div class="tech-icon floating" style="--delay: 0s; top: 10%; left: 40%;"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg"
+                            alt="Flutter"></div>
+                    <div class="tech-icon floating" style="--delay: 1.5s; top: 50%; left: 10%;"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg"
+                            alt="Firebase"></div>
+                    <div class="tech-icon floating" style="--delay: 0.8s; top: 40%; left: 70%;"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
+                            alt="MongoDB"></div>
+                    <div class="tech-icon floating" style="--delay: 2s; top: 75%; left: 35%;"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+                            alt="Node.js"></div>
+                    <div class="tech-icon floating" style="--delay: 1.2s; top: 20%; left: 15%;"><img
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+                            alt="PostgreSQL"></div>
                 </div>
             </div>
         </div>
@@ -106,7 +119,7 @@
 
                         <div class="project-links">
                             <a href="https://play.google.com/store/apps/details?id=com.spokina.learn" target="_blank"
-                                class="btn btn-sm btn-primary"><i data-lucide="play"></i> Play Store</a>
+                                rel="noopener noreferrer" class="btn btn-sm btn-primary"><i data-lucide="play"></i> Play Store</a>
                         </div>
                     </div>
                 </div>
@@ -141,7 +154,7 @@
                         </div>
                         <div class="project-links">
                             <a href="https://play.google.com/store/apps/details?id=com.logixhunt.janaushadhi.customer"
-                                target="_blank" class="btn btn-sm btn-primary">Play Store</a>
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Play Store</a>
                         </div>
                     </div>
                 </div>
@@ -172,7 +185,7 @@
                         </div>
                         <div class="project-links">
                             <a href="https://play.google.com/store/apps/details?id=com.logixhunt.subhlaxmi"
-                                target="_blank" class="btn btn-sm btn-primary">Play Store</a>
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Play Store</a>
                         </div>
                     </div>
                 </div>
@@ -206,6 +219,70 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- SAHARA -->
+                <div class="project-card glass" data-reveal="up">
+                    <div class="project-visuals project-banner banner-ai">
+                        <div class="banner-icon"><i data-lucide="heart-pulse"></i></div>
+                        <span class="banner-tag">5+ Modules · AI + OCR + Voice</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">AI Health Platform</span>
+                        <h3>SAHARA — AI Health Monitoring & Analytics</h3>
+                        <p>A modular Flutter platform combining an AI assistant, voice interaction, OCR extraction,
+                            analytics dashboards, and automated emergency alerts.</p>
+                        <div class="how-it-works">
+                            <ul class="feature-tags">
+                                <li><i data-lucide="bot"></i> AI Assistant & Voice APIs</li>
+                                <li><i data-lucide="scan-text"></i> OCR Document Extraction</li>
+                                <li><i data-lucide="bell-ring"></i> Automated Emergency Alerts</li>
+                                <li><i data-lucide="bar-chart-3"></i> Interactive Analytics Charts</li>
+                            </ul>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">BLoC/Provider</span>
+                            <span class="tech-tag">OCR</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Hardikk1308" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-outline"><i data-lucide="github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Konnect -->
+                <div class="project-card glass" data-reveal="up">
+                    <div class="project-visuals project-banner banner-iot">
+                        <div class="banner-icon"><i data-lucide="battery-charging"></i></div>
+                        <span class="banner-tag">4+ Metric Categories · Real-Time</span>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-type">IoT Vehicle Monitoring</span>
+                        <h3>Konnect — IoT EV Tracking Platform</h3>
+                        <p>A real-time vehicle-monitoring platform built with asynchronous Firebase streams for
+                            continuous telemetry, GPS tracking, and selective UI updates.</p>
+                        <div class="how-it-works">
+                            <ul class="feature-tags">
+                                <li><i data-lucide="map-pin"></i> Live GPS & Route Status</li>
+                                <li><i data-lucide="battery-charging"></i> Battery Metrics & Telemetry</li>
+                                <li><i data-lucide="sliders-horizontal"></i> Multi-Category Filtering & Alerts</li>
+                            </ul>
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">BLoC/Provider</span>
+                            <span class="tech-tag">GPS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Hardikk1308" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-outline"><i data-lucide="github"></i> GitHub</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -218,21 +295,68 @@
             </div>
 
             <div class="skills-grid">
-                <div class="skill-category glass" data-reveal="left">
-                    <h3>Frontend & UI</h3>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>Frontend</h3>
                     <div class="skill-items">
-                        <div class="skill-item">Flutter & Dart</div>
-                        <div class="skill-item">State Management (BLoC/Provider)</div>
-                        <div class="skill-item">Clean UI Architecture</div>
+                        <div class="skill-item">Flutter</div>
+                        <div class="skill-item">Android</div>
+                        <div class="skill-item">Responsive UI</div>
+                        <div class="skill-item">Custom Widgets</div>
+                        <div class="skill-item">Next.js</div>
                     </div>
                 </div>
-                <div class="skill-category glass" data-reveal="right">
-                    <h3>Backend & Systems</h3>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>State Management</h3>
                     <div class="skill-items">
-                        <div class="skill-item">Node.js & Express</div>
-                        <div class="skill-item">Firebase & Supabase</div>
-                        <div class="skill-item">PostgreSQL & MongoDB</div>
-                        <div class="skill-item">RESTful API Design</div>
+                        <div class="skill-item">BLoC</div>
+                        <div class="skill-item">Provider</div>
+                        <div class="skill-item">Riverpod</div>
+                        <div class="skill-item">GetX</div>
+                        <div class="skill-item">SharedPreferences</div>
+                    </div>
+                </div>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>Backend & APIs</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">Express.js</div>
+                        <div class="skill-item">REST APIs</div>
+                        <div class="skill-item">Firebase Auth</div>
+                        <div class="skill-item">Firestore</div>
+                        <div class="skill-item">Dio</div>
+                    </div>
+                </div>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>Languages & DB</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Dart</div>
+                        <div class="skill-item">Java</div>
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">TypeScript</div>
+                        <div class="skill-item">SQL</div>
+                        <div class="skill-item">MongoDB</div>
+                        <div class="skill-item">MySQL</div>
+                    </div>
+                </div>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">Git & GitHub</div>
+                        <div class="skill-item">CI/CD</div>
+                        <div class="skill-item">Postman</div>
+                        <div class="skill-item">Android Studio</div>
+                        <div class="skill-item">VS Code</div>
+                        <div class="skill-item">Google Maps APIs</div>
+                    </div>
+                </div>
+                <div class="skill-category glass" data-reveal="up">
+                    <h3>Engineering</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">OOP & DSA</div>
+                        <div class="skill-item">Agile / Scrum</div>
+                        <div class="skill-item">Testing & Debugging</div>
+                        <div class="skill-item">Code Review</div>
+                        <div class="skill-item">Performance Tuning</div>
                     </div>
                 </div>
             </div>
@@ -250,35 +374,91 @@
                 <div class="timeline-item" data-reveal="left">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content glass">
-                        <span class="time-period">Present</span>
-                        <h3>Freelance Developer</h3>
-                        <p>Building production-level Flutter applications for diverse clients, focusing on scalability
-                            and performance.</p>
+                        <span class="time-period">Nov 2025 – Feb 2026 · On-Site</span>
+                        <h3>Flutter Developer</h3>
+                        <p class="role-company">Logixhunt</p>
+                        <ul class="timeline-points">
+                            <li>Built production Flutter apps for AI-enabled language learning and pharmacy modules using Dart, REST APIs, Firebase, and BLoC/Provider.</li>
+                            <li>Delivered reusable KPI dashboards, trend charts, and filters — improving operational information accessibility by ~40%.</li>
+                            <li>Created structured state-management layers reducing duplicated logic by ~30%, and contributed to testing, Git, and CI/CD releases.</li>
+                        </ul>
                     </div>
                 </div>
                 <div class="timeline-item" data-reveal="right">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content glass">
-                        <span class="time-period">Lead</span>
-                        <h3>Technical Club Lead</h3>
-                        <p>Mentoring developers and managing technical projects within the university community.</p>
+                        <span class="time-period">Apr 2025 – Oct 2025 · Remote</span>
+                        <h3>Flutter Developer Intern</h3>
+                        <p class="role-company">Navyug Telematics</p>
+                        <ul class="timeline-points">
+                            <li>Engineered a real-time logistics platform with Flutter, Firebase, Google Maps APIs, GPS, and BLoC/Provider.</li>
+                            <li>Built live map tracking, route visualization, FCM notifications, and Firebase streams — boosting monitoring efficiency by ~60%.</li>
+                            <li>Optimized async data loading and state sync, cutting perceived response time by ~25% while minimizing widget rebuilds.</li>
+                        </ul>
                     </div>
                 </div>
                 <div class="timeline-item" data-reveal="left">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content glass">
-                        <span class="time-period">Impact</span>
-                        <h3>Hackathon Organizer</h3>
-                        <p>Key organizer for HackIndia and Smart India Hackathon (SIH), fostering innovation.</p>
+                        <span class="time-period">Sept 2024 – Jan 2025 · On-Site</span>
+                        <h3>Flutter Frontend Developer</h3>
+                        <p class="role-company">Rungta Tech</p>
+                        <ul class="timeline-points">
+                            <li>Developed a 4-role Hostel Management System (students, boarders, guards, management) with RBAC, QR entry, and dashboards.</li>
+                            <li>Replaced manual record handling, cutting operational workload by ~50% with reusable auth, QR, and form components.</li>
+                        </ul>
                     </div>
                 </div>
                 <div class="timeline-item" data-reveal="right">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content glass">
-                        <span class="time-period">Contributor</span>
-                        <h3>GirlScript Contributor</h3>
-                        <p>Contributing to open-source projects and supporting diversity in technology.</p>
+                        <span class="time-period">Leadership & Community</span>
+                        <h3>Technical Club Lead & Hackathon Organizer</h3>
+                        <p class="role-company">University Community · HackIndia · SIH</p>
+                        <ul class="timeline-points">
+                            <li>Led technical activities, project development, and peer collaboration across hackathon-focused events.</li>
+                            <li>Organized HackIndia and Smart India Hackathon workflows, coordinating participants and technical tracks.</li>
+                        </ul>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="highlights">
+        <div class="container">
+            <div class="section-title" data-reveal="up">
+                <h2>Achievements & Credentials</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card glass" data-reveal="up">
+                    <div class="bento-icon"><i data-lucide="trophy"></i></div>
+                    <h3>Achievements</h3>
+                    <ul class="bento-list">
+                        <li><strong>Winner</strong> — CodeUtsav 9.0, NIT Raipur 2025</li>
+                        <li><strong>Finalist</strong> — Smart India Hackathon 2023 (Top 100 of 10,000+ teams)</li>
+                        <li><strong>Top 5 Finalist</strong> — HackIndia 2025</li>
+                    </ul>
+                </div>
+
+                <div class="bento-card glass" data-reveal="up">
+                    <div class="bento-icon"><i data-lucide="award"></i></div>
+                    <h3>Certifications</h3>
+                    <ul class="bento-list">
+                        <li><strong>Flutter Development</strong> — Skillup</li>
+                        <li><strong>Microsoft Azure AI</strong> — Coding Spoon</li>
+                        <li><strong>Data Analytics</strong> — OneRoadmap</li>
+                    </ul>
+                </div>
+
+                <div class="bento-card glass" data-reveal="up">
+                    <div class="bento-icon"><i data-lucide="graduation-cap"></i></div>
+                    <h3>Education</h3>
+                    <p class="edu-school">Rungta College of Engineering and Technology</p>
+                    <p class="edu-degree">B.Tech — Computer Science & Engineering (Artificial Intelligence)</p>
+                    <span class="time-period">2022 – 2027 · Bhilai, India</span>
                 </div>
             </div>
         </div>
@@ -294,16 +474,23 @@
                     chat.</p>
 
                 <div class="contact-methods">
-                    <a href="mailto:hardikpawar.dev@gmail.com" class="contact-pill glass-btn">
+                    <a href="mailto:hardikpawar2811@gmail.com" class="contact-pill glass-btn">
                         <i data-lucide="mail"></i> Email Me
                     </a>
-                    <a href="https://linkedin.com/in/hardikpawar" target="_blank" class="contact-pill glass-btn">
+                    <a href="tel:+919098044880" class="contact-pill glass-btn">
+                        <i data-lucide="phone"></i> +91 9098044880
+                    </a>
+                    <a href="https://www.linkedin.com/in/hardik-pawar-971616250" target="_blank"
+                        rel="noopener noreferrer" class="contact-pill glass-btn">
                         <i data-lucide="linkedin"></i> LinkedIn
                     </a>
-                    <a href="https://github.com/hardikpawar" target="_blank" class="contact-pill glass-btn">
+                    <a href="https://github.com/Hardikk1308" target="_blank" rel="noopener noreferrer"
+                        class="contact-pill glass-btn">
                         <i data-lucide="github"></i> GitHub
                     </a>
                 </div>
+                <p class="contact-email">Or reach out directly at <a
+                        href="mailto:hardikpawar2811@gmail.com">hardikpawar2811@gmail.com</a></p>
             </div>
         </div>
     </section>
